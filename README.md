@@ -1,34 +1,93 @@
-<h1 align="center">Hi 👋, I'm Pratik Gabani</h1>
-<h3 align="center">A MERN Stack developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pratikgabani&label=Profile%20views&color=0e75b6&style=flat" alt="pratikgabani" /> </p>
-<img src="./github-logo.png" alt = "Coding" width = "400" align = "right">
-<p align="left"> <a href="https://twitter.com/pratikgabani07" target="blank"><img src="https://img.shields.io/twitter/follow/pratikgabani07?logo=twitter&style=for-the-badge" alt="pratikgabani07" /></a> </p>
+<div align="center">
 
-- 🔭 I’m currently working on [Resihub](https://resi-hub.onrender.com)
+# Hi 👋, I'm Pratik Gabani
 
-- 🌱 I’m currently learning **Data Structures & Algorithms**
+### Full-Stack Developer | MERN Stack | Exploring Generative AI
 
-- 👯 I’m looking to collaborate on **new projects**
+Building practical web applications and exploring how AI can make software smarter.
 
-- 👨‍💻 All of my projects are available at [https://github.com/Pratikgabani](https://github.com/Pratikgabani)
+<img src="https://komarev.com/ghpvc/?username=pratikgabani&label=Profile%20Views&color=6366f1&style=flat" alt="Profile Views" />
 
-- 📫 Reach me on **pratikgabani07@gmail.com**
+[![Portfolio](https://img.shields.io/badge/Portfolio-pratikgabani.me-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://pratikgabani.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pratikgabani)
+[![X](https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pratikXcode)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/pratikgabani07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pratikgabani07" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pratikgabani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pratikgabani" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/pratikgabani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="pratikgabani" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/pratikgabani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="pratikgabani" height="30" width="40" /></a>
+</div>
+
+---
+
+### 👨‍💻 About Me
+
+- 💻 Full-stack developer passionate about building scalable web applications.
+- 🌱 Currently learning **Generative AI**.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🤝 Open to collaborating on interesting projects.
+- 🚀 Exploring new technologies and building things that solve real problems.
+- 📫 Reach me at **[pratikgabani07@gmail.com](mailto:pratikgabani07@gmail.com)**.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,java,python" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+**Frontend Development**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratikgabani&show_icons=true&locale=en&layout=compact" alt="pratikgabani" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pratikgabani&show_icons=true&locale=en" alt="pratikgabani" /></p>
+**Backend & Database**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratikgabani&" alt="pratikgabani" /></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" />
+</p>
 
+**Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|:---|:---|:---|
+| [ResiHub](https://resi-hub.onrender.com) | Smart Residential Community Management Platform | MERN, JWT, Stripe |
+| [Vibe Code Editor](https://github.com/Pratikgabani/vibe-code-editor) | AI-powered browser-based code editor | Next.js, TypeScript, Groq |
+| [StreamVault](https://github.com/Pratikgabani/StreamVault) | Backend-focused video streaming platform with authentication, video management and engagement features | Node.js, Express.js, MongoDB |
+
+---
+
+### 💡 Coding Profiles
+
+<div align="center">
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/pratikgabani)
+[![GeeksForGeeks](https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/pratikgabani)
+
+</div>
+
+---
+
+### 🤝 Let's Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://pratikgabani.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pratikgabani)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pratikXcode)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pratikgabani07@gmail.com)
+
+<br/>
+
+**Thanks for visiting my profile! Let's build something awesome together.**
+
+</div>
